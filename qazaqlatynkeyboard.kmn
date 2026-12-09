@@ -1,0 +1,9 @@
+c Qazaq Latyn Keyboard
+c Author: Muratqazaq
+c Description: Qazaq-Latyn pernetaqta / Qazaq-Latin keyboard
+
+store(&VERSION) '10.0'
+
+begin Unicode > use(main)
+
+group(main) using keys
