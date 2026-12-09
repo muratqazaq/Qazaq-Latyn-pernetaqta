@@ -3,9 +3,8 @@ c Author: Muratqazaq
 c Description: Qazaq-Latyn pernetaqta / Qazaq-Latin keyboard
 
 store(&VERSION) '10.0'
+store(&layoutfile) 'qazaqlatynkeyboard.keyman-touch-layout'
 
 begin Unicode > use(main)
 
 group(main) using keys
-
-store(&layoutfile) 'qazaqlatynkeyboard.keyman-touch-layout'
