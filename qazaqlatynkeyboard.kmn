@@ -8,4 +8,4 @@ begin Unicode > use(main)
 
 group(main) using keys
 
-&layoutfile = 'qazaqlatynkeyboard.keyman-touch-layout'
+store(&layoutfile) 'qazaqlatynkeyboard.keyman-touch-layout'
