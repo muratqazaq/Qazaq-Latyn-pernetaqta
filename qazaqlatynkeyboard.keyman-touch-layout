@@ -57,7 +57,7 @@
           {
             "id": 4,
             "key": [
-              {"id":"K_SHIFT","text":"*Shift*","layer":"shift"},
+              {"id":"K_SHIFT","text":"*Shift*","nextlayer":"shift"},
               {"id":"K_SPACE","text":"*Sp*","width":400},
               {"id":"K_BKSP","text":"*BkSp*"},
               {"id":"K_ENTER","text":"*Enter*"}
@@ -120,7 +120,7 @@
           {
             "id": 4,
             "key": [
-              {"id":"K_SHIFT","text":"*Shifted*","layer":"default"},
+              {"id":"K_SHIFT","text":"*Shifted*","nextlayer":"default"},
               {"id":"K_SPACE","text":"*Sp*","width":400},
               {"id":"K_BKSP","text":"*BkSp*"},
               {"id":"K_ENTER","text":"*Enter*"}
